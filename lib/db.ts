@@ -40,3 +40,4 @@ async function connectToDatabase()
         return cached.connection;
     }
 
+export default connectToDatabase;
